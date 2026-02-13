@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Shriboo 💙</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:black;
+color:white;
+overflow:hidden;
+text-align:center;
+}
+
+.page{
+display:none;
+padding:20px;
+height:100vh;
+}
+
+.active{
+display:block;
+animation:fade 1s;
+}
+
+@keyframes fade{
+from{opacity:0; transform:scale(1.05);}
+to{opacity:1; transform:scale(1);}
+}
+
+.title{
+font-size:32px;
+color:#00ffff;
+text-shadow:0 0 10px cyan,0 0 20px blue;
+}
+
+.name3d{
+font-size:40px;
+color:#ff00ff;
+text-shadow:0 0 10px pink,0 0 20px magenta,0 0 40px purple;
+}
+
+.photo{
+width:90%;
+max-width:350px;
+border-radius:20px;
+box-shadow:0 0 20px pink;
+animation:zoom 10s infinite alternate;
+}
+
+@keyframes zoom{
+from{transform:scale(1);}
+to{transform:scale(1.1);}
+}
+
+p{
+font-size:18px;
+line-height:1.5;
+}
+
+.nextBtn{
+position:fixed;
+bottom:20px;
+left:50%;
+transform:translateX(-50%);
+padding:12px 30px;
+background:#ff00ff;
+color:white;
+border:none;
+border-radius:30px;
+font-size:16px;
+box-shadow:0 0 15px pink;
+}
+
+#musicControl{
+position:fixed;
+bottom:10px;
+right:10px;
+background:rgba(0,0,0,0.6);
+padding:8px;
+border-radius:10px;
+}
+
+#musicControl button{
+padding:6px;
+background:#00ffff;
+border:none;
+border-radius:6px;
+}
+
+#musicControl input{
+width:80px;
+}
+
+/* Hearts */
+.heart{
+position:fixed;
+font-size:20px;
+animation:float 5s linear infinite;
+}
+
+@keyframes float{
+from{bottom:-10px;opacity:1;}
+to{bottom:110%;opacity:0;}
+}
+
+/* Cake */
+#cake{
+font-size:120px;
+cursor:pointer;
+}
+
+/* Fireworks */
+.fire{
+position:fixed;
+width:6px;
+height:6px;
+background:white;
+border-radius:50%;
+animation:boom 1s linear;
+}
+
+@keyframes boom{
+from{transform:scale(1);}
+to{transform:scale(20);opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- MUSIC -->
+<audio id="music" loop>
+<source src="music.mp3" type="audio/mp3">
+</audio>
+
+<!-- MUSIC CONTROLS -->
+<div id="musicControl">
+<button onclick="toggleMusic()">🎵</button>
+<input type="range" id="volume" min="0" max="1" step="0.01" value="0.5">
+</div>
+
+<!-- PAGE 1 INTRO -->
+<div class="page active" id="page1">
+<div class="name3d">Loshri 💙</div>
+<p id="typing"></p>
+<button class="nextBtn" onclick="startLove()">Start 💙</button>
+</div>
+
+<!-- ANNIVERSARY -->
+<div class="page" id="page2">
+<img src="ani1.jpeg" class="photo"><br><br>
+<p>
+One year ago, we became us.  
+You changed my life in ways I never expected.  
+You became my peace, my chaos, my everything.
+</p>
+<button class="nextBtn" onclick="nextPage()">Next 💞</button>
+</div>
+
+<div class="page" id="page3">
+<img src="ani2.jpeg" class="photo"><br><br>
+<p>
+We fought, we laughed, we cried.  
+But we never gave up.  
+You are my girlfriend, my best friend, my safe place.
+</p>
+<button class="nextBtn" onclick="nextPage()">Next 💞</button>
+</div>
+
+<div class="page" id="page4">
+<img src="ani3.jpeg" class="photo"><br><br>
+<p>
+This is just the beginning of our story.  
+More years, more memories, more love.  
+I promise to grow with you forever.
+</p>
+<button class="nextBtn" onclick="nextPage()">Valentine Week 💘</button>
+</div>
+
+<!-- VALENTINE WEEK -->
+<div class="page" id="page5">
+<h2 class="title">🌹 Rose Day</h2>
+<img src="v1.jpeg" class="photo"><p>You are my most beautiful rose 🌹</p>
+<button class="nextBtn" onclick="nextPage()">Next</button>
+</div>
+
+<div class="page" id="page6">
+<h2 class="title">💍 Propose Day</h2>
+<img src="v2.jpeg" class="photo"><p>Will you stay with me forever? 💍</p>
+<button class="nextBtn" onclick="nextPage()">Next</button>
+</div>
+
+<div class="page" id="page7">
+<h2 class="title">🍫 Chocolate Day</h2>
+<img src="v3.jpeg" class="photo"><p>You are sweeter than chocolate 🍫</p>
+<button class="nextBtn" onclick="nextPage()">Next</button>
+</div>
+
+<div class="page" id="page8">
+<h2 class="title">🧸 Teddy Day</h2>
+<img src="v4.jpeg" class="photo"><p>I want to hug you forever 🧸</p>
+<button class="nextBtn" onclick="nextPage()">Next</button>
+</div>
+
+<div class="page" id="page9">
+<h2 class="title">🤝 Promise Day</h2>
+<img src="v5.jpeg" class="photo"><p>I promise to never leave you 🤝</p>
+<button class="nextBtn" onclick="nextPage()">Next</button>
+</div>
+
+<div class="page" id="page10">
+<h2 class="title">🤗 Hug Day</h2>
+<img src="v6.jpeg" class="photo"><p>Sending you the tightest hug 🤗</p>
+<button class="nextBtn" onclick="nextPage()">Next</button>
+</div>
+
+<div class="page" id="page11">
+<h2 class="title">💋 Kiss Day</h2>
+<img src="v7.jpeg" class="photo"><p>You are my favorite feeling 💋</p>
+<button class="nextBtn" onclick="nextPage()">Cake 🎂</button>
+</div>
+
+<!-- CAKE PAGE -->
+<div class="page" id="page12">
+<h2 class="title">Tap the Cake 🎂</h2>
+<div id="cake" onclick="cutCake()">🎂</div>
+<p>Cut the cake my love 💙</p>
+</div>
+
+<!-- FINAL PAGE -->
+<div class="page" id="page13">
+<h1 class="title">HAPPY ANNIVERSARY & VALENTINE 💙</h1>
+<p>
+Loyshri, my Shriboo,  
+You are my happiness, my madness, my home.  
+This year with you was the most beautiful chapter of my life.  
+No matter what happens, I want you in my future.  
+I love you endlessly.  
+
+Forever Yours,  
+Bubba 💙
+</p>
+</div>
+
+<script>
+let page=1;
+let totalPages=13;
+let music=document.getElementById("music");
+
+// Typing intro
+let text="Hey Loyshri 💙 This is made only for you. Love, Antariksh.";
+let i=0;
+setInterval(()=>{
+ if(i<text.length){
+ document.getElementById("typing").innerHTML+=text.charAt(i);
+ i++;
+ }
+},80);
+
+// Next page
+function nextPage(){
+document.getElementById("page"+page).classList.remove("active");
+page++;
+document.getElementById("page"+page).classList.add("active");
+}
+
+// Start
+function startLove(){
+music.play();
+nextPage();
+}
+
+// Music control
+function toggleMusic(){
+if(music.paused) music.play();
+else music.pause();
+}
+
+document.getElementById("volume").oninput=function(){
+music.volume=this.value;
+};
+
+// Floating hearts
+setInterval(()=>{
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="💙";
+h.style.left=Math.random()*100+"%";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),5000);
+},300);
+
+// Cake cutting
+function cutCake(){
+document.getElementById("cake").innerHTML="🍰";
+for(let i=0;i<100;i++){
+let f=document.createElement("div");
+f.className="fire";
+f.style.left=Math.random()*100+"%";
+f.style.top=Math.random()*100+"%";
+document.body.appendChild(f);
+setTimeout(()=>f.remove(),1000);
+}
+setTimeout(nextPage,2000);
+}
+
+// Swipe navigation (mobile)
+let startX=0;
+document.addEventListener("touchstart",e=>startX=e.touches[0].clientX);
+document.addEventListener("touchend",e=>{
+let endX=e.changedTouches[0].clientX;
+if(startX-endX>50) nextPage();
+});
+</script>
+
+</body>
+</html>
